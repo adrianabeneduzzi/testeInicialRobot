@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-13T02:24:53.670196" rpa="false" schemaversion="5">
+<suite id="s1" name="testeInicialRobot" source="C:\testeInicialRobot">
+<suite id="s1-s1" name="Example" source="C:\testeInicialRobot\example.robot">
+<test id="s1-s1-t1" name="Abrir Google" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-13T02:24:53.965536" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com'.</msg>
+<arg>https://www.google.com</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-13T02:24:53.965132" elapsed="2.333547"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-13T02:24:56.299373" elapsed="2.164425"/>
+</kw>
+<status status="PASS" start="2025-11-13T02:24:53.960905" elapsed="4.503480"/>
+</test>
+<status status="PASS" start="2025-11-13T02:24:53.731756" elapsed="4.738413"/>
+</suite>
+<status status="PASS" start="2025-11-13T02:24:53.677201" elapsed="4.797053"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="testeInicialRobot" id="s1" pass="1" fail="0" skip="0">testeInicialRobot</stat>
+<stat name="Example" id="s1-s1" pass="1" fail="0" skip="0">testeInicialRobot.Example</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
